@@ -1,71 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b111b"/>
-      <stop offset="55%" stop-color="#132238"/>
-      <stop offset="100%" stop-color="#0f1724"/>
-    </linearGradient>
-    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e0a44b"/>
-      <stop offset="50%" stop-color="#f5c97a"/>
-      <stop offset="100%" stop-color="#58b4e8"/>
-    </linearGradient>
-    <pattern id="weave" width="24" height="24" patternUnits="userSpaceOnUse">
-      <rect width="24" height="24" fill="none"/>
-      <path d="M0 12 H12 M12 0 V12 M12 24 V12 M24 12 H12" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
-      <rect x="2" y="2" width="8" height="8" rx="1.5" fill="#e0a44b" fill-opacity="0.035"/>
-      <rect x="14" y="14" width="8" height="8" rx="1.5" fill="#58b4e8" fill-opacity="0.035"/>
-    </pattern>
-  </defs>
-
-  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#weave)"/>
-  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#2c3e55" stroke-width="1.5"/>
-
-  <!-- Top accent bar -->
-  <rect x="56" y="48" width="96" height="4" rx="2" fill="url(#gold)"/>
-
-  <!-- Live status pill -->
-  <g transform="translate(930, 42)">
-    <rect width="214" height="30" rx="15" fill="#13293d" stroke="#2b5478" stroke-width="1"/>
-    <circle cx="18" cy="15" r="4.5" fill="#34d399">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
-    </circle>
-    <text x="32" y="19.5" fill="#d8e6f3" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" font-weight="600">Orteks v1.0 · Live &amp; Verified</text>
-  </g>
-
-  <!-- Main Heading -->
-  <text x="56" y="122" fill="#f8fafc" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="1.2">EMİR İNAN</text>
-
-  <!-- Subtitle -->
-  <text x="56" y="162" fill="#e0a44b" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="0.4">
-    Mechanical Engineer  ·  Composite Structures &amp; FEA  ·  Engineering Software
-  </text>
-
-  <!-- Affiliation -->
-  <text x="56" y="196" fill="#9fb3c8" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="400">
-    Atatürk University — Mechanical Engineering (Mechanics)  |  Ansys ACP · Material Designer · MAPDL · CalculiX
-  </text>
-
-  <!-- Divider -->
-  <line x1="56" y1="226" x2="1144" y2="226" stroke="#24374d" stroke-width="1"/>
-
-  <!-- Bottom metric pills -->
-  <g transform="translate(56, 248)" font-family="'Segoe UI', Inter, Arial, sans-serif">
-    <rect x="0" y="0" width="235" height="40" rx="8" fill="#101d2e" stroke="#263c54"/>
-    <text x="16" y="25" fill="#f5c97a" font-size="13.5" font-weight="700">ORTEKS</text>
-    <text x="80" y="25" fill="#cbd5e1" font-size="13">Composite Cockpit</text>
-
-    <rect x="252" y="0" width="262" height="40" rx="8" fill="#101d2e" stroke="#263c54"/>
-    <text x="268" y="25" fill="#34d399" font-size="13.5" font-weight="700">16/17</text>
-    <text x="315" y="25" fill="#cbd5e1" font-size="13">Ansys 2023 R2 within 5%</text>
-
-    <rect x="531" y="0" width="262" height="40" rx="8" fill="#101d2e" stroke="#263c54"/>
-    <text x="547" y="25" fill="#58b4e8" font-size="13.5" font-weight="700">22/23</text>
-    <text x="594" y="25" fill="#cbd5e1" font-size="13">CalculiX 2.22 within 5%</text>
-
-    <rect x="810" y="0" width="278" height="40" rx="8" fill="#101d2e" stroke="#263c54"/>
-    <text x="826" y="25" fill="#e0a44b" font-size="13.5" font-weight="700">RVE · ACP</text>
-    <text x="904" y="25" fill="#cbd5e1" font-size="13">Hybrid Intraply FEA</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Emir İnan, makine mühendisi: kompozit yapılar, sonlu elemanlar ve mühendislik yazılımı">
+<rect width="1200" height="400" rx="14" fill="#13202b"/>
+<text x="60" y="158" fill="#f4f1e8" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-1.5">Emir İnan</text>
+<text x="62" y="208" fill="#e0a44b" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="27" font-weight="600">Makine mühendisi</text>
+<text x="62" y="262" fill="#c6d0d6" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="21">Kompozit yapılar, sonlu elemanlar analizi</text>
+<text x="62" y="292" fill="#c6d0d6" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="21">ve tarayıcıda çalışan mühendislik yazılımları</text>
+<text x="62" y="342" fill="#8fa1ae" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17">Atatürk Üniversitesi, Mekanik Anabilim Dalı</text>
+<g><polygon points="689.1,295.0 890.0,341.0 890.0,348.0 689.1,302.0" fill="#e9e4d6" fill-opacity=".45"/><polygon points="890.0,341.0 1090.9,295.0 1090.9,302.0 890.0,348.0" fill="#e9e4d6" fill-opacity=".62"/><polygon points="890.0,249.0 1090.9,295.0 890.0,341.0 689.1,295.0" fill="#13202b"/><polygon points="890.0,249.0 1090.9,295.0 890.0,341.0 689.1,295.0" fill="#e9e4d6" fill-opacity=".26" stroke="#e9e4d6" stroke-width="1.2"/><path d="M877.9 251.8L1078.8 297.8M855.8 256.8L1056.7 302.8M833.7 261.9L1034.6 307.9M811.6 266.9L1012.5 312.9M789.5 272.0L990.5 318.0M767.5 277.1L968.4 323.1M745.4 282.1L946.3 328.1M723.3 287.2L924.2 333.2M701.2 292.2L902.1 338.2" stroke="#e9e4d6" stroke-width="1.5" stroke-opacity=".85" fill="none"/><text x="1160" y="300.0" text-anchor="end" fill="#e9e4d6" font-size="15" font-family="Consolas,Menlo,monospace">0°</text></g>
+<g><polygon points="689.1,266.0 890.0,312.0 890.0,319.0 689.1,273.0" fill="#e0a44b" fill-opacity=".45"/><polygon points="890.0,312.0 1090.9,266.0 1090.9,273.0 890.0,319.0" fill="#e0a44b" fill-opacity=".62"/><polygon points="890.0,220.0 1090.9,266.0 890.0,312.0 689.1,266.0" fill="#13202b"/><polygon points="890.0,220.0 1090.9,266.0 890.0,312.0 689.1,266.0" fill="#e0a44b" fill-opacity=".26" stroke="#e0a44b" stroke-width="1.2"/><path d="M1077.5 262.9L1077.5 269.1M1061.9 259.4L1061.9 272.6M1046.3 255.8L1046.3 276.2M1030.6 252.2L1030.6 279.8M1015.0 248.6L1015.0 283.4M999.4 245.0L999.4 287.0M983.8 241.5L983.8 290.5M968.1 237.9L968.1 294.1M952.5 234.3L952.5 297.7M936.9 230.7L936.9 301.3M921.3 227.2L921.3 304.8M905.6 223.6L905.6 308.4M890.0 220.0L890.0 312.0M874.4 223.6L874.4 308.4M858.7 227.2L858.7 304.8M843.1 230.7L843.1 301.3M827.5 234.3L827.5 297.7M811.9 237.9L811.9 294.1M796.2 241.5L796.2 290.5M780.6 245.0L780.6 287.0M765.0 248.6L765.0 283.4M749.4 252.2L749.4 279.8M733.7 255.8L733.7 276.2M718.1 259.4L718.1 272.6M702.5 262.9L702.5 269.1" stroke="#e0a44b" stroke-width="1.5" stroke-opacity=".85" fill="none"/><text x="1160" y="271.0" text-anchor="end" fill="#e0a44b" font-size="15" font-family="Consolas,Menlo,monospace">45°</text></g>
+<g><polygon points="689.1,237.0 890.0,283.0 890.0,290.0 689.1,244.0" fill="#3fb6c4" fill-opacity=".45"/><polygon points="890.0,283.0 1090.9,237.0 1090.9,244.0 890.0,290.0" fill="#3fb6c4" fill-opacity=".62"/><polygon points="890.0,191.0 1090.9,237.0 890.0,283.0 689.1,237.0" fill="#13202b"/><polygon points="890.0,191.0 1090.9,237.0 890.0,283.0 689.1,237.0" fill="#3fb6c4" fill-opacity=".26" stroke="#3fb6c4" stroke-width="1.2"/><path d="M876.6 194.1L903.4 194.1M845.4 201.2L934.6 201.2M814.1 208.4L965.9 208.4M782.9 215.5L997.1 215.5M751.6 222.7L1028.4 222.7M720.4 229.8L1059.6 229.8M689.1 237.0L1090.9 237.0M720.4 244.2L1059.6 244.2M751.6 251.3L1028.4 251.3M782.9 258.5L997.1 258.5M814.1 265.6L965.9 265.6M845.4 272.8L934.6 272.8M876.6 279.9L903.4 279.9" stroke="#3fb6c4" stroke-width="1.5" stroke-opacity=".85" fill="none"/><text x="1160" y="242.0" text-anchor="end" fill="#3fb6c4" font-size="15" font-family="Consolas,Menlo,monospace">−45°</text></g>
+<g><polygon points="689.1,208.0 890.0,254.0 890.0,261.0 689.1,215.0" fill="#7f93a6" fill-opacity=".45"/><polygon points="890.0,254.0 1090.9,208.0 1090.9,215.0 890.0,261.0" fill="#7f93a6" fill-opacity=".62"/><polygon points="890.0,162.0 1090.9,208.0 890.0,254.0 689.1,208.0" fill="#13202b"/><polygon points="890.0,162.0 1090.9,208.0 890.0,254.0 689.1,208.0" fill="#7f93a6" fill-opacity=".26" stroke="#7f93a6" stroke-width="1.2"/><path d="M1078.8 205.2L877.9 251.2M1056.7 200.2L855.8 246.2M1034.6 195.1L833.7 241.1M1012.5 190.1L811.6 236.1M990.5 185.0L789.5 231.0M968.4 179.9L767.5 225.9M946.3 174.9L745.4 220.9M924.2 169.8L723.3 215.8M902.1 164.8L701.2 210.8" stroke="#7f93a6" stroke-width="1.5" stroke-opacity=".85" fill="none"/><text x="1160" y="213.0" text-anchor="end" fill="#7f93a6" font-size="15" font-family="Consolas,Menlo,monospace">90°</text></g>
+<g><polygon points="689.1,179.0 890.0,225.0 890.0,232.0 689.1,186.0" fill="#7f93a6" fill-opacity=".45"/><polygon points="890.0,225.0 1090.9,179.0 1090.9,186.0 890.0,232.0" fill="#7f93a6" fill-opacity=".62"/><polygon points="890.0,133.0 1090.9,179.0 890.0,225.0 689.1,179.0" fill="#13202b"/><polygon points="890.0,133.0 1090.9,179.0 890.0,225.0 689.1,179.0" fill="#7f93a6" fill-opacity=".26" stroke="#7f93a6" stroke-width="1.2"/><path d="M1078.8 176.2L877.9 222.2M1056.7 171.2L855.8 217.2M1034.6 166.1L833.7 212.1M1012.5 161.1L811.6 207.1M990.5 156.0L789.5 202.0M968.4 150.9L767.5 196.9M946.3 145.9L745.4 191.9M924.2 140.8L723.3 186.8M902.1 135.8L701.2 181.8" stroke="#7f93a6" stroke-width="1.5" stroke-opacity=".85" fill="none"/><text x="1160" y="184.0" text-anchor="end" fill="#7f93a6" font-size="15" font-family="Consolas,Menlo,monospace">90°</text></g>
+<g><polygon points="689.1,150.0 890.0,196.0 890.0,203.0 689.1,157.0" fill="#3fb6c4" fill-opacity=".45"/><polygon points="890.0,196.0 1090.9,150.0 1090.9,157.0 890.0,203.0" fill="#3fb6c4" fill-opacity=".62"/><polygon points="890.0,104.0 1090.9,150.0 890.0,196.0 689.1,150.0" fill="#13202b"/><polygon points="890.0,104.0 1090.9,150.0 890.0,196.0 689.1,150.0" fill="#3fb6c4" fill-opacity=".26" stroke="#3fb6c4" stroke-width="1.2"/><path d="M876.6 107.1L903.4 107.1M845.4 114.2L934.6 114.2M814.1 121.4L965.9 121.4M782.9 128.5L997.1 128.5M751.6 135.7L1028.4 135.7M720.4 142.8L1059.6 142.8M689.1 150.0L1090.9 150.0M720.4 157.2L1059.6 157.2M751.6 164.3L1028.4 164.3M782.9 171.5L997.1 171.5M814.1 178.6L965.9 178.6M845.4 185.8L934.6 185.8M876.6 192.9L903.4 192.9" stroke="#3fb6c4" stroke-width="1.5" stroke-opacity=".85" fill="none"/><text x="1160" y="155.0" text-anchor="end" fill="#3fb6c4" font-size="15" font-family="Consolas,Menlo,monospace">−45°</text></g>
+<g><polygon points="689.1,121.0 890.0,167.0 890.0,174.0 689.1,128.0" fill="#e0a44b" fill-opacity=".45"/><polygon points="890.0,167.0 1090.9,121.0 1090.9,128.0 890.0,174.0" fill="#e0a44b" fill-opacity=".62"/><polygon points="890.0,75.0 1090.9,121.0 890.0,167.0 689.1,121.0" fill="#13202b"/><polygon points="890.0,75.0 1090.9,121.0 890.0,167.0 689.1,121.0" fill="#e0a44b" fill-opacity=".26" stroke="#e0a44b" stroke-width="1.2"/><path d="M1077.5 117.9L1077.5 124.1M1061.9 114.4L1061.9 127.6M1046.3 110.8L1046.3 131.2M1030.6 107.2L1030.6 134.8M1015.0 103.6L1015.0 138.4M999.4 100.0L999.4 142.0M983.8 96.5L983.8 145.5M968.1 92.9L968.1 149.1M952.5 89.3L952.5 152.7M936.9 85.7L936.9 156.3M921.3 82.2L921.3 159.8M905.6 78.6L905.6 163.4M890.0 75.0L890.0 167.0M874.4 78.6L874.4 163.4M858.7 82.2L858.7 159.8M843.1 85.7L843.1 156.3M827.5 89.3L827.5 152.7M811.9 92.9L811.9 149.1M796.2 96.5L796.2 145.5M780.6 100.0L780.6 142.0M765.0 103.6L765.0 138.4M749.4 107.2L749.4 134.8M733.7 110.8L733.7 131.2M718.1 114.4L718.1 127.6M702.5 117.9L702.5 124.1" stroke="#e0a44b" stroke-width="1.5" stroke-opacity=".85" fill="none"/><text x="1160" y="126.0" text-anchor="end" fill="#e0a44b" font-size="15" font-family="Consolas,Menlo,monospace">45°</text></g>
+<g><polygon points="689.1,92.0 890.0,138.0 890.0,145.0 689.1,99.0" fill="#e9e4d6" fill-opacity=".45"/><polygon points="890.0,138.0 1090.9,92.0 1090.9,99.0 890.0,145.0" fill="#e9e4d6" fill-opacity=".62"/><polygon points="890.0,46.0 1090.9,92.0 890.0,138.0 689.1,92.0" fill="#13202b"/><polygon points="890.0,46.0 1090.9,92.0 890.0,138.0 689.1,92.0" fill="#e9e4d6" fill-opacity=".26" stroke="#e9e4d6" stroke-width="1.2"/><path d="M877.9 48.8L1078.8 94.8M855.8 53.8L1056.7 99.8M833.7 58.9L1034.6 104.9M811.6 63.9L1012.5 109.9M789.5 69.0L990.5 115.0M767.5 74.1L968.4 120.1M745.4 79.1L946.3 125.1M723.3 84.2L924.2 130.2M701.2 89.2L902.1 135.2" stroke="#e9e4d6" stroke-width="1.5" stroke-opacity=".85" fill="none"/><text x="1160" y="97.0" text-anchor="end" fill="#e9e4d6" font-size="15" font-family="Consolas,Menlo,monospace">0°</text></g>
+<text x="890" y="378" text-anchor="middle" fill="#8fa1ae" font-size="16" font-family="Consolas,Menlo,monospace">[0/45/−45/90]s</text>
 </svg>
