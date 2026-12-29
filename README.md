@@ -17,7 +17,7 @@ Kompozit laminat tasarım ve analiz uygulaması. Malzemeyi seçip katmanları di
 | [Ansys Mechanical 2023 R2](https://github.com/Emir3d/orteks/blob/main/docs/ORTEKS_ANSYS_DOGRULAMA_RAPORU.md) | 16 / 17 | Silindirik kabuk frekansı, −%12,8 |
 | [CalculiX 2.22](https://github.com/Emir3d/orteks/blob/main/docs/DOGRULAMA_RAPORU.md) | 22 / 23 | Silindirik kabuk frekansı, −%12,7 |
 
-<sub>CalculiX satırı, kalın plakada kullanılması önerilen FSDT sonuçlarını sayar.</sub>
+CalculiX satırı, kalın plakada kullanılması önerilen FSDT sonuçlarını sayar.
 
 ## Diğer projeler
 
