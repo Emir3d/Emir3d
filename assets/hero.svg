@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b111b"/>
+      <stop offset="55%" stop-color="#132238"/>
+      <stop offset="100%" stop-color="#0f1724"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e0a44b"/>
+      <stop offset="50%" stop-color="#f5c97a"/>
+      <stop offset="100%" stop-color="#58b4e8"/>
+    </linearGradient>
+    <pattern id="weave" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="none"/>
+      <path d="M0 12 H12 M12 0 V12 M12 24 V12 M24 12 H12" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+      <rect x="2" y="2" width="8" height="8" rx="1.5" fill="#e0a44b" fill-opacity="0.035"/>
+      <rect x="14" y="14" width="8" height="8" rx="1.5" fill="#58b4e8" fill-opacity="0.035"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#weave)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#2c3e55" stroke-width="1.5"/>
+
+  <!-- Top accent bar -->
+  <rect x="56" y="48" width="96" height="4" rx="2" fill="url(#gold)"/>
+
+  <!-- Live status pill -->
+  <g transform="translate(930, 42)">
+    <rect width="214" height="30" rx="15" fill="#13293d" stroke="#2b5478" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="19.5" fill="#d8e6f3" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" font-weight="600">Orteks v1.0 · Live &amp; Verified</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="56" y="122" fill="#f8fafc" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="1.2">EMİR İNAN</text>
+
+  <!-- Subtitle -->
+  <text x="56" y="162" fill="#e0a44b" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="0.4">
+    Mechanical Engineer  ·  Composite Structures &amp; FEA  ·  Engineering Software
+  </text>
+
+  <!-- Affiliation -->
+  <text x="56" y="196" fill="#9fb3c8" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="400">
+    Atatürk University — Mechanical Engineering (Mechanics)  |  Ansys ACP · Material Designer · MAPDL · CalculiX
+  </text>
+
+  <!-- Divider -->
+  <line x1="56" y1="226" x2="1144" y2="226" stroke="#24374d" stroke-width="1"/>
+
+  <!-- Bottom metric pills -->
+  <g transform="translate(56, 248)" font-family="'Segoe UI', Inter, Arial, sans-serif">
+    <rect x="0" y="0" width="235" height="40" rx="8" fill="#101d2e" stroke="#263c54"/>
+    <text x="16" y="25" fill="#f5c97a" font-size="13.5" font-weight="700">ORTEKS</text>
+    <text x="80" y="25" fill="#cbd5e1" font-size="13">Composite Cockpit</text>
+
+    <rect x="252" y="0" width="262" height="40" rx="8" fill="#101d2e" stroke="#263c54"/>
+    <text x="268" y="25" fill="#34d399" font-size="13.5" font-weight="700">16/16</text>
+    <text x="315" y="25" fill="#cbd5e1" font-size="13">Ansys 2023 R2 Verified</text>
+
+    <rect x="531" y="0" width="262" height="40" rx="8" fill="#101d2e" stroke="#263c54"/>
+    <text x="547" y="25" fill="#58b4e8" font-size="13.5" font-weight="700">22/22</text>
+    <text x="594" y="25" fill="#cbd5e1" font-size="13">CalculiX 2.22 Verified</text>
+
+    <rect x="810" y="0" width="278" height="40" rx="8" fill="#101d2e" stroke="#263c54"/>
+    <text x="826" y="25" fill="#e0a44b" font-size="13.5" font-weight="700">RVE · ACP</text>
+    <text x="904" y="25" fill="#cbd5e1" font-size="13">Hybrid Intraply FEA</text>
+  </g>
+</svg>
