@@ -10,10 +10,10 @@
     <img src="https://img.shields.io/badge/Çevrimdışı_İndir-v1.0.0-1f3a52?style=for-the-badge&logo=github&logoColor=white" alt="Orteks İndir" />
   </a>
   <a href="https://github.com/Emir3d/orteks/blob/main/docs/ORTEKS_ANSYS_DOGRULAMA_RAPORU.md">
-    <img src="https://img.shields.io/badge/Ansys_2023_R2-16%2F16_Doğrulandı-2e7d32?style=for-the-badge" alt="Ansys Doğrulama" />
+    <img src="https://img.shields.io/badge/Ansys_2023_R2-16%2F17_±%255_içinde-2e7d32?style=for-the-badge" alt="Ansys Doğrulama" />
   </a>
   <a href="https://github.com/Emir3d/orteks/blob/main/docs/DOGRULAMA_RAPORU.md">
-    <img src="https://img.shields.io/badge/CalculiX_2.22-22%2F22_Doğrulandı-1565c0?style=for-the-badge" alt="CalculiX Doğrulama" />
+    <img src="https://img.shields.io/badge/CalculiX_2.22-22%2F23_±%255_içinde-1565c0?style=for-the-badge" alt="CalculiX Doğrulama" />
   </a>
 </p>
 
@@ -42,7 +42,7 @@ Merhaba, ben **Emir İnan**. **Atatürk Üniversitesi Makine Mühendisliği (Mek
         <li><b>3B Katman İstifleme (ACP Benzeri):</b> A–B–D rijitlik matrisleri, ısıl/nem etkileri</li>
         <li><b>Hasar Kriterleri:</b> Max Stress, Max Strain, Tsai–Hill, Tsai–Wu, Hashin, Puck</li>
         <li><b>Yapısal Çözücüler:</b> CLPT/FSDT plaka, Timoshenko kiriş & sandviç, Donnell silindirik kabuk, von Kármán burkulma sonrası, delikli plaka <i>K<sub>t</sub></i></li>
-        <li><b>Çift FEA Doğrulaması:</b> Ansys 2023 R2 (<b>16/16</b>) + CalculiX 2.22 (<b>22/22</b>) + canlı analitik testler</li>
+        <li><b>Çift FEA Doğrulaması:</b> Ansys 2023 R2 (<b>16/17</b>) + CalculiX 2.22 (<b>22/23</b>), ±%5 içinde + canlı analitik testler</li>
       </ul>
       <p>
         <a href="https://emir3d.github.io/orteks/"><b>Canlı Demo →</b></a> &nbsp;|&nbsp;
@@ -68,7 +68,7 @@ Merhaba, ben **Emir İnan**. **Atatürk Üniversitesi Makine Mühendisliği (Mek
 | **Orteks v1.0** | Kompozit CAE & Web | Tarayıcı tabanlı kompozit laminat tasarım, analiz ve optimizasyon kokpiti (Ansys & CalculiX doğrulanmış) | [Canlı](https://emir3d.github.io/orteks/) · [Repo](https://github.com/Emir3d/orteks) |
 | **Hibrit İntraply Kompozitler** | FEA & Akademik | Karbon–Aramid / Cam / Bazalt 12 katmanlı intraply laminatlarda Material Designer RVE, ACP, eğilme, burkulma ve modal analiz (2026) | *Bilimsel Araştırmalar Kongresi* |
 | **7 Hills Istanbul Metro** | Python & Ağ Analizi | İstanbul metro ağı modelleme ve görselleştirme çalışması | [Repo](https://github.com/Emir3d/-7-hills-istanbul-metro-network) |
-| **Mühendislik CV & Portföy** | Web / Portföy | Akademik ve mühendislik özgeçmiş şablonları | [CV](https://github.com/Emir3d/muhendislik-cv) · [Portföy](https://github.com/Emir3d/muhendislik-portfolyom) |
+| **Mühendislik CV Sitesi** | Web / Portföy | Mühendislik projeleri, sertifikalar ve teknik notlar | [Canlı](https://emir3d.github.io/muhendislik-cv/) · [Repo](https://github.com/Emir3d/muhendislik-cv) |
 
 ---
 
